@@ -1,0 +1,12 @@
+{
+  "run_id": 516638114546413,
+  "job_id": 731347464292798,
+  "workspace_id": 7474646761572014,
+  "start_time": 1760000000000,
+  "end_time": 1760000480000,
+  "setup_duration": 120000,
+  "execution_duration": 340000,
+  "cleanup_duration": 0,
+  "state": {"result_state": "SUCCESS"},
+  "tasks": [{"attempt_number": 0, "cluster_instance": {"cluster_id": "1103-050128-6oi55i4w", "spark_context_id": "app-20261103050303-0000"}}]
+}

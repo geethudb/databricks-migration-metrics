@@ -1,0 +1,5 @@
+{"Event":"SparkListenerApplicationStart","Timestamp":1760000120000,"App ID":"app-20261103050303-0000"}
+{"Event":"SparkListenerExecutorAdded","Timestamp":1760000125000,"Executor ID":"1"}
+{"Event":"SparkListenerTaskEnd","Stage ID":0,"Task Info":{"Launch Time":1760000130000,"Finish Time":1760000250000},"Task Metrics":{"Executor Run Time":120000,"Executor CPU Time":100000000000,"JVM GC Time":8000,"Input Metrics":{"Records Read":50000000,"Bytes Read":5000000000},"Shuffle Write Metrics":{"Shuffle Bytes Written":800000000}}}
+{"Event":"SparkListenerTaskEnd","Stage ID":1,"Task Info":{"Launch Time":1760000250000,"Finish Time":1760000460000},"Task Metrics":{"Executor Run Time":210000,"Executor CPU Time":190000000000,"JVM GC Time":12000,"Shuffle Read Metrics":{"Remote Bytes Read":800000000,"Local Bytes Read":0,"Fetch Wait Time":9000},"Output Metrics":{"Records Written":120000,"Bytes Written":9000000}}}
+{"Event":"SparkListenerApplicationEnd","Timestamp":1760000470000}

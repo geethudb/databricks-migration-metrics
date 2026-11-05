@@ -1,0 +1,10 @@
+{
+  "reference": {"jobId": "wordcount-dataproc-001", "projectId": "demo-project"},
+  "placement": {"clusterName": "bench-dataproc"},
+  "status": {"state": "DONE", "stateStartTime": "2026-01-01T00:20:00Z"},
+  "statusHistory": [
+    {"state": "PENDING", "stateStartTime": "2026-01-01T00:00:00Z"},
+    {"state": "RUNNING", "stateStartTime": "2026-01-01T00:05:00Z"}
+  ],
+  "yarnApplications": [{"name": "application_1700000000000_0001"}]
+}

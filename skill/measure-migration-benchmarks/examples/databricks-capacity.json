@@ -1,0 +1,1 @@
+{"driver_vcpus": 4, "driver_memory_gib": 30.5, "worker_count": 2, "worker_vcpus": 4, "worker_memory_gib": 30.5, "executor_cores": 4, "executor_memory_gib": 21}
