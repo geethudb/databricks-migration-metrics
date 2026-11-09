@@ -1,6 +1,6 @@
 ---
 name: measure-migration-benchmarks
-description: Collect, calculate, and compare Spark job benchmark metrics across a platform migration — e.g. Dataproc, EMR, HDInsight, or on-prem Spark as the source and Databricks as the target. Produces one platform-neutral canonical row per run (identity, time, efficiency, work-done, engine acceleration, cost) and a source-vs-target comparison with speedup/savings verdicts. Use for migration benchmarking, apples-to-apples performance and cost comparison, Spark event-log parsing, and evidence-tracked run manifests.
+description: Collect, calculate, and compare Spark job benchmark metrics across a platform migration — e.g. Dataproc, EMR, HDInsight, or on-prem Spark as the source and Databricks as the target. Produces one canonical row per run (identity, time, efficiency, work-done, engine acceleration, cost) and a source-vs-target comparison with speedup/savings verdicts. Use for migration benchmarking, apples-to-apples performance and cost comparison, Spark event-log parsing, and evidence-tracked run manifests.
 ---
 
 # Measure Migration Benchmarks
