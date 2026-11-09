@@ -8,19 +8,7 @@ compare apples to apples.
 It ships as a self-contained skill under
 [`skill/measure-migration-benchmarks/`](skill/measure-migration-benchmarks/).
 
-## Why it generalizes
 
-Every Spark engine emits the **same Spark event-log format**, so all
-event-log-derived metrics (time, work done, efficiency) are computed by one
-shared engine. Only each platform's *control plane* differs, and that is
-isolated behind a tiny **adapter**. Add a platform = add one adapter module;
-nothing downstream changes.
-
-```
-native control-plane JSON ─> adapter ─> canonical RunDescriptor ─┐
-Spark event log ─> shared event engine ──────────────────────────┴─> collectors ─> canonical row
-                                                      source row + target row ─> compare_runs ─> verdict
-```
 
 ## Quick start (no cloud access needed)
 
