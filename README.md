@@ -1,6 +1,6 @@
 # databricks-migration-metrics
 
-A platform-neutral Spark job benchmark toolkit for **migration comparisons** —
+A Spark job benchmark toolkit for **migration comparisons** —
 measure a workload the same way on the platform you are leaving (Dataproc, EMR,
 HDInsight, on-prem Spark) and the platform you are moving to (Databricks), then
 compare apples to apples.
